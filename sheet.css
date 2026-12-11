@@ -7,7 +7,7 @@ body { font-family: "DejaVu Sans", "Liberation Sans", sans-serif; font-size: 10.
 h1 { font-size: 24pt; line-height: 1.15; margin: 0 0 4mm; }
 .lede { font-size: 12.5pt; color: #3b4252; margin: 0 0 10mm; }
 h2 { font-size: 13pt; margin: 9mm 0 2mm; color: #111827; border-top: 1px solid #e5e7eb; padding-top: 4mm; }
-.page > h2:first-child { margin-top: 0; }
+.page > h2:first-child { margin-top: 0; border-top: 0; padding-top: 0; }
 p { margin: 0 0 3mm; }
 .steps { padding-left: 6mm; margin: 0; }
 .steps li { margin-bottom: 2.5mm; }
