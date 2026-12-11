@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>VisualCI feature sheet</title>
+<link rel="stylesheet" href="sheet.css">
+</head>
+<body>
+<section class="page">
+  <header>
+    <p class="brand">VisualCI</p>
+    <h1>Visual review for PDFs and screenshots</h1>
+    <p class="lede">VisualCI compares the PDFs, screenshots and images your test suite makes with the versions you approved. When one changes, you see the change before it merges.</p>
+  </header>
+
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li><strong>Your tests write files.</strong> PDFs, PNG screenshots, or snapshot files from Jest, Vitest and the like.</li>
+    <li><strong>One CI step sends them.</strong> Add VisualCI's action after your tests. In GitHub Actions it signs in with the run's own ID token, so there's no secret to add.</li>
+    <li><strong>VisualCI compares them.</strong> Each file is checked against the last approved version. A pull request's check waits until someone approves what changed.</li>
+  </ol>
+
+  <h2>PDFs, page by page</h2>
+  <p>VisualCI draws every page of a PDF with PDFBox or MuPDF and compares the pixels with the approved page. A changed page shows the old page, the new one and the pixels that differ. Text that changes on every run, like today's date on an invoice, can be masked so it never counts as a change.</p>
+
+  <h2>Reviews by people and coding agents</h2>
+  <p>Review a build in the web app: approve it, reject it, or approve one page. Coding agents can do the same through VisualCI's MCP server. They read a build's changes and look at each page before they approve.</p>
+</section>
+
+<section class="page">
+  <h2>Works with your CI</h2>
+  <p>The docs have setup guides for GitHub Actions, GitLab CI, CircleCI, Bitbucket Pipelines, Buildkite, Jenkins and more. Any other CI runs VisualCI's command-line tool with a project token. GitHub's merge queue is supported, and so are suites split across parallel jobs.</p>
+
+  <h2>Free for open source</h2>
+  <p>A project for a public repository draws on an open source pool of 1,000,000 credits a month, on any plan. Pull requests from forks are sent without a token.</p>
+
+  <h2>A public gallery</h2>
+  <p>Approved screenshots and PDFs can be published at stable URLs, so your docs and website show the current version. This sheet is published that way. It's printed from HTML in its own repository's CI, and VisualCI publishes each approved version.</p>
+
+  <h2>Get started</h2>
+  <p>Install the GitHub App on a repository, add the action after your tests, and open a pull request. The quick start is at <span class="url">visualci.com/docs/quick-start</span>.</p>
+
+  <footer>
+    <p>VisualCI is made by DocSpring. This sheet's source is at <span class="url">github.com/visualcihq/visualci-feature-sheet</span>.</p>
+  </footer>
+</section>
+</body>
+</html>

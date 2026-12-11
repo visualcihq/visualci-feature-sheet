@@ -1,0 +1,26 @@
+name: VisualCI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  id-token: write # VisualCI checks the run with GitHub: no token needed
+  contents: read
+
+jobs:
+  sheet:
+    runs-on: ubuntu-24.04 # a fixed release, so the fonts stay the same
+    steps:
+      - uses: actions/checkout@v4
+      - name: Print the sheet to PDF
+        run: |
+          mkdir -p pdfs
+          google-chrome --headless --disable-gpu --no-pdf-header-footer \
+            --print-to-pdf=pdfs/visualci-feature-sheet.pdf "file://$PWD/sheet.html"
+          ls -la pdfs
+      - uses: DocSpring/visualci-action@v1
+        if: ${{ !cancelled() }}
+        with:
+          upload: pdfs

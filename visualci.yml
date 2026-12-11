@@ -1,0 +1,12 @@
+# The feature sheet is a public PDF: each approved version is published at
+# https://app.visualci.com/g/visualcihq/visualci-feature-sheet/
+gallery:
+  groups:
+    - name: sheets
+      title: Feature sheets
+      include: ["**"]
+      pdfs: true
+  entries:
+    "visualci-feature-sheet.pdf":
+      title: VisualCI feature sheet
+      description: What VisualCI does, on two pages.
