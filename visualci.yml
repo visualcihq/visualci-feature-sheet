@@ -7,6 +7,6 @@ gallery:
       include: ["**"]
       pdfs: true
   entries:
-    "visualci-feature-sheet.pdf":
+    "visualci-feature-sheet":
       title: VisualCI feature sheet
       description: What VisualCI does, on two pages.
